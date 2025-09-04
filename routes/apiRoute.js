@@ -1,6 +1,5 @@
 const express = require('express');
 const router = express.Router();
-const link = require('../models/URLSchema');
 const crypto = require('crypto');
 
 // Ambil "Pool" database nya
